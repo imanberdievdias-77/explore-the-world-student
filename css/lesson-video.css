@@ -1,0 +1,15 @@
+.lesson-video{margin:2.5rem 0;padding:clamp(1rem,2.8vw,1.8rem);border:1px solid #d9e6e1;border-radius:10px;background:#fff;min-width:0}
+.lesson-video-heading h2{font:700 clamp(1.5rem,3vw,2.1rem)/1.1 Georgia,serif;letter-spacing:-.025em;margin:.3rem 0 .6rem;color:#173e43}
+.lesson-video-heading>p:not(.eyebrow){margin:.45rem 0;color:#526f68;max-width:70ch}
+.lesson-video-heading .lesson-video-review{font-size:.85rem;color:#566e67}
+.lesson-video-heading .lesson-video-note{background:#eaf4ed;border-left:4px solid #478f7e;padding:.7rem .85rem;color:#173e43}
+.lesson-video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:6px;background:#173e43;margin:1rem 0}
+.lesson-video-frame video{display:block;width:100%;height:100%;object-fit:contain}
+.lesson-video-options{display:flex;flex-wrap:wrap;gap:.8rem 1.8rem;align-items:center}
+.lesson-video-options label{display:flex;gap:.5rem;align-items:center;font-size:.9rem;font-weight:700}
+.lesson-video-options input{width:1.15rem;height:1.15rem;accent-color:#24766c}
+.lesson-video-options select{font:inherit;color:#173e43;background:#fff;border:1px solid #91b0a4;border-radius:5px;padding:.4rem}
+.lesson-video-options input:focus-visible,.lesson-video-options select:focus-visible,.lesson-video video:focus-visible{outline:3px solid #c77c4e;outline-offset:3px}
+.lesson-video-status{font-size:.85rem;color:#526f68;margin:.75rem 0 0}
+@media(max-width:700px){.lesson-video{margin:1.8rem 0}.lesson-video-options{align-items:flex-start;flex-direction:column}}
+@media print{.lesson-video{display:none!important}}

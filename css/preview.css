@@ -1,0 +1,3 @@
+
+.preview-notice{background:#e7f3ed;color:#244f45;padding:.48rem 1rem;text-align:center;font-size:.84rem;border-bottom:1px solid #d3e5dc}
+.preview-poster{display:grid;place-items:center;aspect-ratio:16/9;background:#e9f4ec;border-radius:6px;overflow:hidden;margin:1rem 0}.preview-poster img{display:block;width:100%;height:100%;object-fit:contain}.preview-pending{color:#335e53;font-weight:700}.preview-no-audio{padding:.8rem;background:#e7f3ed;border-radius:6px;color:#244f45}@media print{.preview-notice,.lesson-video{display:none!important}}
